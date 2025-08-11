@@ -1,0 +1,46 @@
+.banner-carousel {
+  width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+.slick-dots {
+  bottom: 10px;
+}
+
+.slick-dots li button:before {
+  font-size: 10px;
+  color: #999;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #333;
+}
+
+
+@media screen and (max-width: 768px) {
+  .banner-carousel {
+    margin: 0;
+  }
+
+  .banner-img {
+    height: auto; 
+    max-height: 250px; 
+  }
+
+  .slick-dots li button:before {
+    font-size: 8px;
+  }
+
+  .slick-dots {
+    bottom: 6px;
+  }
+}

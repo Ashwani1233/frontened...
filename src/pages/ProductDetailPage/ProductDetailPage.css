@@ -1,0 +1,315 @@
+
+.tatacliq-detail-container {
+  display: flex;
+  gap: 30px;
+  padding: 40px 60px;
+  background: #fff;
+  max-width: 1400px;
+  margin: auto;
+  align-items: flex-start;
+  font-family: "Roboto", sans-serif;
+}
+
+
+.tatacliq-gallery {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.tatacliq-gallery-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.tatacliq-gallery-top .tatacliq-item {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.tatacliq-gallery-top img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tatacliq-gallery-top img:hover {
+  transform: scale(1.05);
+}
+
+/* Discount Badge */
+.tatacliq-discount {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d32f2f;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.tatacliq-finer {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+
+.tatacliq-gallery-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.tatacliq-gallery-bottom .tatacliq-item {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tatacliq-gallery-bottom img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tatacliq-gallery-bottom img:hover {
+  transform: scale(1.05);
+}
+
+
+.tatacliq-right-info {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tatacliq-brand {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.tatacliq-title {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.4;
+}
+
+
+.tatacliq-price-section {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.tatacliq-price-section .price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.tatacliq-price-section .original-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 16px;
+}
+
+.tatacliq-price-section .discount {
+  color: #d32f2f;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+
+.tatacliq-rating {
+  font-size: 15px;
+  color: #333;
+}
+
+
+.tatacliq-size-section {
+  margin-top: 10px;
+}
+
+.tatacliq-size-section strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.tatacliq-size-section .sizes {
+  display: flex;
+  gap: 10px;
+}
+
+.size-btn {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+
+.size-btn:hover {
+  border-color: #000;
+}
+
+.size-btn.selected {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+
+.tatacliq-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.buy-now {
+  background: #d32f2f;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buy-now:hover {
+  background: #b71c1c;
+}
+
+.add-to-bag {
+  background: #000;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-to-bag:hover {
+  background: #333;
+}
+
+
+
+
+
+.similar-products-section {
+  margin-top: 50px;
+  padding: 20px 40px;
+}
+
+.similar-products-section h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+
+.similar-products-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+
+.similar-product-card {
+  width: 180px; 
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.similar-product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.similar-product-card img {
+  width: 100%;
+  height: 200px;          
+  object-fit: contain;    
+  background: #f9f9f9;    
+  border-radius: 6px;
+  padding: 5px;         
+}
+
+
+.similar-info {
+  margin-top: 8px;
+}
+
+.similar-info .brand {
+  font-weight: 600;
+  font-size: 14px;
+  color: #222;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.similar-info .title {
+  font-size: 12px;
+  color: #666;
+  margin: 3px 0;
+  height: 32px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.similar-info .price-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.similar-info .price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+.similar-info .original-price {
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #888;
+}
+
+.similar-info .discount {
+  font-size: 12px;
+  color: green;
+  font-weight: 500;
+}

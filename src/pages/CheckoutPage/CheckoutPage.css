@@ -1,0 +1,175 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap');
+
+.checkout-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 35px 30px;
+  background: linear-gradient(135deg, #fafafa, #f0f4f8);
+  font-family: 'Raleway', sans-serif;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  color: #333;
+  transition: box-shadow 0.3s ease;
+}
+
+.checkout-container:hover {
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+.checkout-container h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #2c3e50;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.checkout-section {
+  background: white;
+  padding: 30px 35px;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.checkout-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.12);
+}
+
+.checkout-section h3 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #34495e;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  border-bottom: 2px solid #ff3f6c;
+  padding-bottom: 8px;
+}
+
+.checkout-section input[type="text"] {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 400;
+  outline: none;
+  background: #f9f9f9;
+  box-shadow: inset 3px 3px 6px #d1d9e6, inset -3px -3px 6px #ffffff;
+  transition: box-shadow 0.3s ease;
+  font-family: 'Raleway', sans-serif;
+}
+
+.checkout-section input[type="text"]:focus {
+  box-shadow: inset 3px 3px 6px #ff3f6c, inset -3px -3px 10px #ffe6f0;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  font-size: 17px;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+  color: #2c3e50;
+  letter-spacing: 0.02em;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+}
+
+.checkout-section h4 {
+  text-align: right;
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 20px;
+  color: #ff3f6c;
+  letter-spacing: 0.08em;
+  text-shadow: 1px 1px 3px rgba(255, 63, 108, 0.4);
+}
+
+.checkout-section label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  color: #34495e;
+  transition: color 0.3s ease;
+}
+
+.checkout-section label:hover {
+  color: #ff3f6c;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 20px 0;
+  background: linear-gradient(135deg, #ff3f6c 0%, #e53760 100%);
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: background 0.4s ease, box-shadow 0.4s ease, transform 0.25s ease;
+  font-family: 'Raleway', sans-serif;
+  box-shadow: 0 6px 20px rgba(255, 63, 108, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  user-select: none;
+}
+
+.checkout-btn:hover {
+  background: linear-gradient(135deg, #e53760 0%, #c72d58 100%);
+  box-shadow: 0 10px 30px rgba(255, 63, 108, 0.7);
+  transform: translateY(-4px);
+}
+
+.checkout-btn:active {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 22px rgba(255, 63, 108, 0.6);
+}
+
+.checkout-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+  color: #888;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+@media (max-width: 600px) {
+  .checkout-container {
+    padding: 25px 20px;
+  }
+
+  .checkout-section {
+    padding: 25px 20px;
+  }
+
+  .checkout-section h3 {
+    font-size: 20px;
+  }
+
+  .checkout-item {
+    font-size: 15px;
+  }
+
+  .checkout-btn {
+    font-size: 18px;
+    padding: 16px 0;
+  }
+}

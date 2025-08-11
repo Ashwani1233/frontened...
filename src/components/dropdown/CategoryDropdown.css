@@ -1,0 +1,61 @@
+.category-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 800px;
+  background: white;
+  border: 1px solid #ddd;
+  display: flex;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.category-sidebar {
+  width: 200px;
+  padding: 16px;
+  border-right: 1px solid #eee;
+}
+
+.category-item {
+  padding: 8px 0;
+  color: #666;
+  cursor: pointer;
+}
+
+.category-item.active {
+  color: #000;
+  font-weight: bold;
+}
+
+.category-content {
+  display: flex;
+  flex: 1;
+  padding: 16px;
+}
+
+.category-column {
+  flex: 1;
+  padding: 0 16px;
+}
+
+.category-column h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.category-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-column li {
+  cursor: pointer;
+  padding: 4px 0;
+  color: #444;
+}
+
+.category-column li:hover {
+  text-decoration: underline;
+}

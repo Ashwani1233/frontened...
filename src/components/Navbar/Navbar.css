@@ -1,0 +1,190 @@
+.navbar-container {
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* ===== TOP NAVBAR ===== */
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 40px;
+  font-size: 13px;
+  background: black;
+}
+
+.top-navbar .top-left .luxury-link {
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+.top-navbar .top-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-navbar .top-right span {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.top-navbar .top-right span:hover {
+  color: #e43351;
+}
+
+/* ===== ACCOUNT DROPDOWN ===== */
+.account-section {
+  position: relative;
+  display: inline-block;
+}
+
+.user-icon {
+  cursor: pointer;
+}
+
+.account-dropdown {
+  position: absolute;
+  top: 100%; /* dropdown right below */
+  right: 0;
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 150px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  pointer-events: auto;
+  /* Note: controlled by React state, so no display:none here */
+}
+
+.account-dropdown span {
+  display: block;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.account-dropdown span:hover {
+  color: #ff3366;
+}
+
+/* ===== BOTTOM NAVBAR ===== */
+.bottom-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px;
+  background: #222;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tata {
+  color: white;
+}
+
+.cliq {
+  color: #ddd;
+}
+
+.fashion .pink {
+  color: #ff2c72;
+}
+
+.fashion .blue {
+  color: #3399ff;
+}
+
+/* ===== NAV LINKS & DROPDOWNS ===== */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.categories-container,
+.brands-container {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.categories-dropdown,
+.brands-dropdown {
+  position: absolute;
+  top: 100%; /* place dropdown directly below parent */
+  left: 0;
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 200px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  pointer-events: auto;
+  /* Controlled by React state - no display:none */
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #333;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 200px;
+}
+
+.mic-icon {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* ===== NAV ICONS ===== */
+.nav-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.nav-icons svg {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-icons svg:hover {
+  color: white;
+}
+
+.icon-wrapper {
+  position: relative;
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.icon-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 2px 6px;
+  font-weight: bold;
+  line-height: 1;
+}
+
